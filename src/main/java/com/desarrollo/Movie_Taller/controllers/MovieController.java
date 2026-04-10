@@ -25,7 +25,7 @@ public class MovieController {
         model.addAttribute("movie", new Movies());
         model.addAttribute("genres", genreService.findAll());
         model.addAttribute("classifications", classificationService.findAll());
-        return "addMovie";
+        return "movies/addMovie";
     }
 
     @PostMapping("/save")
@@ -39,7 +39,7 @@ public class MovieController {
         model.addAttribute("movie", moviesService.findById(id));
         model.addAttribute("genres", genreService.findAll());
         model.addAttribute("classifications", classificationService.findAll());
-        return "addMovie";
+        return "movies/addMovie";
     }
 
     @PostMapping("/delete/{id}")

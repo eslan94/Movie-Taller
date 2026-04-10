@@ -15,7 +15,7 @@ public class User {
     private String nombre;
     private String apellido;
     private String email;
-    private String contraseña;
+    private String password;
     private String celular;
 
    @ManyToMany(fetch = FetchType.EAGER)
@@ -58,12 +58,12 @@ public class User {
         this.email = email;
     }
 
-    public String getContraseña() {
-        return contraseña;
+    public String getPassword() {
+        return password;
     }
 
-    public void setContraseña(String contraseña) {
-        this.contraseña = contraseña;
+    public void setPassword(String password) {
+        this.password = password;
     }
 
     public String getCelular() {
