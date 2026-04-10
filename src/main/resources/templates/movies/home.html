@@ -15,7 +15,7 @@
     <div class="container">
         <a class="navbar-brand text-danger fw-bold" href="/">CINE-MIEP</a>
         <div class="d-flex align-items-center">
-            <span th:if="${username != null}" class="text-white me-3">Hola, <span class="text-info" th:text="${username}"></span></span>
+            <span th:if="${username != null}" class="text-white me-3">Hola, <span class="text-white" th:text="${username}"></span></span>
 
             <div sec:authorize="hasRole('ROLE_ADMIN')">
                 <a th:href="@{/admin/movies/new}" class="btn btn-outline-danger btn-sm me-2">+ Agregar Película</a>
@@ -35,7 +35,7 @@
             <div class="card movie-card h-100 shadow">
                 <img th:src="${movie.imageUrl}" class="card-img-top" style="height: 350px; object-fit: cover;">
                 <div class="card-body text-center">
-                    <h5 th:text="${movie.title}" class="fw-bold mb-3"></h5>
+                    <h5 th:text="${movie.title}" class="fw-bold text-white mb-3"></h5>
 
                     <a th:if="${movie.trailerUrl != null}" th:href="${movie.trailerUrl}" target="_blank" class="btn btn-sm btn-outline-info w-100 mb-2">▶ Ver Trailer</a>
 
