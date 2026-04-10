@@ -24,6 +24,6 @@ public class HomeController {
             model.addAttribute("role", role);
         }
         model.addAttribute("movies", moviesService.findAll());
-        return "home";
+        return "movies/home";
     }
 }
